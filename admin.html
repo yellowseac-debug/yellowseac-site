@@ -186,7 +186,7 @@
       <label>标题</label>
       <input type="text" id="videoTitle" placeholder="视频标题">
       <label>类型标签</label>
-      <input type="text" id="videoTag" placeholder="如：短片、纪录片、商业">
+      <input type="text" id="videoTag" placeholder="如：产品广告、夜景人像、视觉特效、混剪">
       <label>视频链接</label>
       <input type="text" id="videoUrl" placeholder="B站/YouTube 链接">
       <div class="modal-actions">
@@ -394,7 +394,8 @@
         thumb = filename;
       }
 
-      const video = { id: idx !== '' ? data.videos[idx].id : 'v' + Date.now(), title, tag, thumb, url };
+      const prev = idx !== '' ? data.videos[idx] : null;
+      const video = { ...(prev || {}), id: prev ? prev.id : 'v' + Date.now(), title, tag, thumb, url };
 
       if (idx !== '') {
         data.videos[idx] = video;
