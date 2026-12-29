@@ -3,297 +3,292 @@
     {
       "id": "p1",
       "title": "中式秀禾婚礼",
-      "category": "人像",
+      "category": "照片",
       "tag": "婚礼跟拍",
-      "image": "images/photo-01.jpg"
+      "image": "images/照片/photo-01.jpg"
     },
     {
       "id": "p2",
       "title": "森系人像",
-      "category": "人像",
+      "category": "照片",
       "tag": "人像写真",
-      "image": "images/photo-02.jpg"
+      "image": "images/照片/photo-02.jpg"
     },
     {
       "id": "p4",
       "title": "粉底刷产品图",
-      "category": "产品",
+      "category": "照片",
       "tag": "产品图",
-      "image": "images/photo-04.jpg"
+      "image": "images/照片/photo-04.jpg"
     },
     {
       "id": "p5",
       "title": "白纱人像",
-      "category": "人像",
+      "category": "照片",
       "tag": "婚纱写真",
-      "image": "images/photo-05.jpg"
+      "image": "images/照片/photo-05.jpg"
     },
     {
       "id": "p6",
       "title": "街头酷感",
-      "category": "人像",
+      "category": "照片",
       "tag": "街头人像",
-      "image": "images/photo-06.jpg"
+      "image": "images/照片/photo-06.jpg"
     },
     {
       "id": "p7",
       "title": "花田清新人像",
-      "category": "人像",
+      "category": "照片",
       "tag": "清新人像",
-      "image": "images/photo-07.jpg"
+      "image": "images/照片/photo-07.jpg"
     },
     {
       "id": "p8",
       "title": "暗黑酷辣",
-      "category": "人像",
+      "category": "照片",
       "tag": "酷辣人像",
-      "image": "images/photo-08.jpg"
+      "image": "images/照片/photo-08.jpg"
     },
     {
       "id": "p9",
       "title": "平头化妆刷产品图",
-      "category": "产品",
+      "category": "照片",
       "tag": "产品图",
-      "image": "images/photo-09.jpg"
+      "image": "images/照片/photo-09.jpg"
     },
     {
       "id": "p10",
       "title": "日系清新写真",
-      "category": "人像",
+      "category": "照片",
       "tag": "日系人像",
-      "image": "images/photo-10.jpg"
+      "image": "images/照片/photo-10.jpg"
     },
     {
       "id": "p11",
       "title": "钢化膜产品详情图",
-      "category": "产品",
+      "category": "照片",
       "tag": "产品图",
-      "image": "images/photo-11.jpg"
+      "image": "images/照片/photo-11.jpg"
     }
   ],
   "videos": [
     {
-      "id": "v1",
-      "title": "AI 特效 · 霓虹相框",
-      "tag": "视觉特效",
-      "thumb": "images/video-thumb-01.jpg",
-      "url": "images/AI特效.mp4",
-      "duration": "00:27",
-      "orientation": "landscape"
-    },
-    {
-      "id": "v2",
-      "title": "AI 特效 · 液态跑车",
-      "tag": "视觉特效",
-      "thumb": "images/video-thumb-02.jpg",
-      "url": "images/AI特效2.mp4",
-      "duration": "00:16",
-      "orientation": "landscape"
-    },
-    {
       "id": "v3",
       "title": "一键换装",
+      "category": "ai视频",
       "tag": "AI 换装",
       "thumb": "images/video-thumb-03.jpg",
-      "url": "images/一键换装.mp4",
+      "url": "images/ai视频/一键换装.mp4",
       "duration": "00:08",
       "orientation": "portrait"
     },
     {
       "id": "v4",
       "title": "AI产品宣传（手机膜）",
+      "category": "ai视频",
       "tag": "产品广告",
       "thumb": "images/video-thumb-04.jpg",
-      "url": "images/AI产品宣传（手机膜）.mp4",
+      "url": "images/ai视频/AI产品宣传（手机膜）.mp4",
       "duration": "00:15",
       "orientation": "portrait"
     },
     {
       "id": "v5",
       "title": "人像港风氛围感",
+      "category": "人像视频",
       "tag": "夜景人像",
       "thumb": "images/video-thumb-05.jpg",
-      "url": "images/人像港风氛围感.mp4",
+      "url": "images/人像视频/人像港风氛围感.mp4",
       "duration": "00:23",
       "orientation": "portrait"
     },
     {
       "id": "v6",
       "title": "人像港风氛围感 2",
+      "category": "人像视频",
       "tag": "夜景人像",
       "thumb": "images/video-thumb-06.jpg",
-      "url": "images/人像港风氛围感2.mp4",
+      "url": "images/人像视频/人像港风氛围感2.mp4",
       "duration": "00:28",
       "orientation": "portrait"
     },
     {
       "id": "v7",
       "title": "自制短片",
+      "category": "个人制作",
       "tag": "黑白短片",
       "thumb": "images/video-thumb-07.jpg",
-      "url": "images/自制短片.mp4",
+      "url": "images/个人制作/自制短片.mp4",
       "duration": "01:18",
       "orientation": "landscape"
     },
     {
       "id": "v8",
       "title": "自制短片 2",
+      "category": "个人制作",
       "tag": "剧情短片",
       "thumb": "images/video-thumb-08.jpg",
-      "url": "images/自制短片2.mp4",
+      "url": "images/个人制作/自制短片2.mp4",
       "duration": "02:09",
       "orientation": "landscape"
     },
     {
       "id": "v9",
       "title": "人像酷炫氛围感",
+      "category": "人像视频",
       "tag": "酷感人像",
       "thumb": "images/video-thumb-09.jpg",
-      "url": "images/人像酷炫氛围感.mp4",
+      "url": "images/人像视频/人像酷炫氛围感.mp4",
       "duration": "00:35",
       "orientation": "portrait"
     },
     {
       "id": "v10",
       "title": "网感好物分享",
+      "category": "口播",
       "tag": "购物分享",
       "thumb": "images/video-thumb-10.jpg",
-      "url": "images/网感好物分享.mp4",
+      "url": "images/口播/网感好物分享.mp4",
       "duration": "00:51",
       "orientation": "landscape"
     },
     {
       "id": "v11",
       "title": "产品推广",
+      "category": "口播",
       "tag": "好物种草",
       "thumb": "images/video-thumb-11.jpg",
-      "url": "images/产品推广.mp4",
+      "url": "images/口播/产品推广.mp4",
       "duration": "00:54",
       "orientation": "portrait"
     },
     {
       "id": "v12",
       "title": "港风复古氛围感（博主）",
+      "category": "人像视频",
       "tag": "博主合作",
       "thumb": "images/video-thumb-12.jpg",
-      "url": "images/港风复古氛围感（博主）.mp4",
+      "url": "images/人像视频/港风复古氛围感（博主）.mp4",
       "duration": "00:21",
       "orientation": "portrait"
     },
     {
-      "id": "v13",
-      "title": "AI 毛绒公仔",
-      "tag": "产品广告",
-      "thumb": "images/video-thumb-13.jpg",
-      "url": "images/微信视频2026-10-23_170559_074.mp4",
-      "duration": "00:15",
-      "orientation": "landscape"
-    },
-    {
       "id": "v14",
       "title": "ins 风 · 情侣 Vlog",
+      "category": "个人制作",
       "tag": "旅行记录",
       "thumb": "images/video-thumb-14.jpg",
-      "url": "images/ins风情侣vlog.mp4",
+      "url": "images/个人制作/ins风情侣vlog.mp4",
       "duration": "00:19",
       "orientation": "landscape"
     },
     {
       "id": "v15",
       "title": "抖音热门视频仿拍",
+      "category": "人像视频",
       "tag": "转场仿拍",
       "thumb": "images/video-thumb-15.jpg",
-      "url": "images/抖音热门视频仿拍.mp4",
+      "url": "images/人像视频/抖音热门视频仿拍.mp4",
       "duration": "00:16",
       "orientation": "portrait"
     },
     {
       "id": "v16",
       "title": "AI产品广告",
+      "category": "ai视频",
       "tag": "产品广告",
       "thumb": "images/video-thumb-16.jpg",
-      "url": "images/AI产品广告.mp4",
+      "url": "images/ai视频/AI产品广告.mp4",
       "duration": "00:15",
       "orientation": "landscape"
     },
     {
       "id": "v18",
       "title": "数码 3D 拆解演示",
+      "category": "ai视频",
       "tag": "3D 交互",
       "thumb": "images/video-thumb-18.jpg",
-      "url": "images/数码3D拆解演示.mp4",
+      "url": "images/ai视频/数码3D拆解演示.mp4",
       "duration": "00:20",
       "orientation": "landscape"
     },
     {
       "id": "v19",
       "title": "混剪 · 生活碎片",
+      "category": "个人制作",
       "tag": "情绪混剪",
       "thumb": "images/video-thumb-19.jpg",
-      "url": "images/混剪.mp4",
+      "url": "images/个人制作/混剪.mp4",
       "duration": "00:07",
       "orientation": "landscape"
     },
     {
       "id": "v20",
       "title": "混剪 · 香港碎片",
+      "category": "个人制作",
       "tag": "城市混剪",
       "thumb": "images/video-thumb-20.jpg",
-      "url": "images/混剪2.mp4",
+      "url": "images/个人制作/混剪2.mp4",
       "duration": "00:10",
       "orientation": "landscape"
     },
     {
       "id": "v21",
       "title": "埃及游玩攻略",
+      "category": "口播",
       "tag": "旅游攻略",
       "thumb": "images/video-thumb-21.jpg",
-      "url": "images/埃及游玩攻略.mp4",
+      "url": "images/口播/埃及游玩攻略.mp4",
       "duration": "00:35",
       "orientation": "portrait"
     },
     {
       "id": "v22",
       "title": "AI 选股真相",
+      "category": "口播",
       "tag": "AI 财经",
       "thumb": "images/video-thumb-22.jpg",
-      "url": "images/AI选股真相.mp4",
+      "url": "images/口播/AI选股真相.mp4",
       "duration": "00:18",
       "orientation": "portrait"
     },
     {
       "id": "v23",
       "title": "深圳混日子 Vlog",
+      "category": "个人制作",
       "tag": "生活记录",
       "thumb": "images/video-thumb-23.jpg",
-      "url": "images/深圳混日子vlog.mp4",
+      "url": "images/个人制作/深圳混日子vlog.mp4",
       "duration": "00:38",
       "orientation": "landscape"
     },
     {
       "id": "v24",
       "title": "轻体咖啡好物分享",
+      "category": "口播",
       "tag": "好物种草",
       "thumb": "images/video-thumb-24.jpg",
-      "url": "images/轻体咖啡好物分享.mp4",
+      "url": "images/口播/轻体咖啡好物分享.mp4",
       "duration": "00:56",
       "orientation": "portrait"
     },
     {
       "id": "v25",
       "title": "INFP 逆袭",
+      "category": "口播",
       "tag": "人格解析",
       "thumb": "images/video-thumb-25.jpg",
-      "url": "images/INFP逆袭.mp4",
+      "url": "images/口播/INFP逆袭.mp4",
       "duration": "00:19",
       "orientation": "portrait"
     },
     {
       "id": "v26",
       "title": "香港身份规划",
+      "category": "口播",
       "tag": "身份规划",
       "thumb": "images/video-thumb-26.jpg",
-      "url": "images/香港身份规划.mp4",
+      "url": "images/口播/香港身份规划.mp4",
       "duration": "00:57",
       "orientation": "portrait"
     }
