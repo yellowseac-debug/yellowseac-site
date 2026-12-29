@@ -245,20 +245,56 @@
     },
     {
       "id": "v21",
-      "title": "旅游类口播",
+      "title": "埃及游玩攻略",
       "tag": "旅游攻略",
       "thumb": "images/video-thumb-21.jpg",
-      "url": "images/旅游类口播.mp4",
-      "duration": "00:31",
+      "url": "images/埃及游玩攻略.mp4",
+      "duration": "00:35",
       "orientation": "portrait"
     },
     {
       "id": "v22",
-      "title": "商业口播",
+      "title": "AI 选股真相",
       "tag": "AI 财经",
       "thumb": "images/video-thumb-22.jpg",
-      "url": "images/商业口播.mp4",
+      "url": "images/AI选股真相.mp4",
+      "duration": "00:18",
+      "orientation": "portrait"
+    },
+    {
+      "id": "v23",
+      "title": "深圳混日子 Vlog",
+      "tag": "生活记录",
+      "thumb": "images/video-thumb-23.jpg",
+      "url": "images/深圳混日子vlog.mp4",
+      "duration": "00:38",
+      "orientation": "landscape"
+    },
+    {
+      "id": "v24",
+      "title": "轻体咖啡好物分享",
+      "tag": "好物种草",
+      "thumb": "images/video-thumb-24.jpg",
+      "url": "images/轻体咖啡好物分享.mp4",
+      "duration": "00:56",
+      "orientation": "portrait"
+    },
+    {
+      "id": "v25",
+      "title": "INFP 逆袭",
+      "tag": "人格解析",
+      "thumb": "images/video-thumb-25.jpg",
+      "url": "images/INFP逆袭.mp4",
       "duration": "00:19",
+      "orientation": "portrait"
+    },
+    {
+      "id": "v26",
+      "title": "香港身份规划",
+      "tag": "身份规划",
+      "thumb": "images/video-thumb-26.jpg",
+      "url": "images/香港身份规划.mp4",
+      "duration": "00:57",
       "orientation": "portrait"
     }
   ]
