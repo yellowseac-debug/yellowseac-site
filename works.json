@@ -133,22 +133,12 @@
       "orientation": "landscape"
     },
     {
-      "id": "v10",
-      "title": "网感好物分享",
-      "category": "口播",
-      "tag": "购物分享",
-      "thumb": "images/video-thumb-10.jpg",
-      "url": "images/口播/网感好物分享.mp4",
-      "duration": "00:51",
-      "orientation": "landscape"
-    },
-    {
       "id": "v11",
-      "title": "产品推广",
+      "title": "护肤品好物分享",
       "category": "口播",
       "tag": "好物种草",
       "thumb": "images/video-thumb-11.jpg",
-      "url": "images/口播/产品推广.mp4",
+      "url": "images/口播/护肤品好物分享.mp4",
       "duration": "00:54",
       "orientation": "portrait"
     },
@@ -184,11 +174,11 @@
     },
     {
       "id": "v25",
-      "title": "INFP 逆袭",
+      "title": "INFP 人格分析",
       "category": "口播",
       "tag": "人格解析",
       "thumb": "images/video-thumb-25.jpg",
-      "url": "images/口播/INFP逆袭.mp4",
+      "url": "images/口播/INFP人格分析.mp4",
       "duration": "00:19",
       "orientation": "portrait"
     },
@@ -201,6 +191,16 @@
       "url": "images/口播/香港身份规划.mp4",
       "duration": "00:57",
       "orientation": "portrait"
+    },
+    {
+      "id": "v27",
+      "title": "出游好物分享",
+      "category": "口播",
+      "tag": "购物分享",
+      "thumb": "images/video-thumb-27.jpg",
+      "url": "images/口播/出游好物分享.mp4",
+      "duration": "00:51",
+      "orientation": "landscape"
     },
     {
       "id": "v5",
